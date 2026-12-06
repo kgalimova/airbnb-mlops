@@ -1,0 +1,15 @@
+services:
+  train:
+    build:
+      context: .
+      dockerfile: Dockerfile.train
+    image: airbnb-train
+    env_file:
+      - .env
+    environment:
+      MODEL_DIR: /models
+    volumes:
+      - model_data:/models
+
+volumes:
+  model_data:
