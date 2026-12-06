@@ -1,0 +1,29 @@
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+secretkeys.py
+
+# Data and models
+data/
+models/
+*.pkl
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
