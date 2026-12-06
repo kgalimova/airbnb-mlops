@@ -11,5 +11,20 @@ services:
     volumes:
       - model_data:/models
 
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    image: airbnb-api
+    environment:
+      MODEL_DIR: /models
+    volumes:
+      - model_data:/models:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      train:
+        condition: service_completed_successfully
+
 volumes:
   model_data:
