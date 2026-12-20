@@ -27,3 +27,10 @@ Thumbs.db
 
 # IDE
 .vscode/
+
+# MLflow
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
+mlartifacts/
