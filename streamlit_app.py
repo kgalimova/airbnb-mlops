@@ -75,6 +75,21 @@ st.pyplot(fig)
 plt.close(fig)
 
 
+st.subheader("Сравнение разброса предсказанных цен")
+
+fig, ax = plt.subplots(figsize=(10, 5))
+
+ax.boxplot(
+    [baseline["predicted_price"], new["predicted_price"]],
+    tick_labels=["Базовая выборка", "Новая выборка"]
+)
+
+ax.set_ylabel("Предсказанная цена")
+
+st.pyplot(fig)
+plt.close(fig)
+
+
 st.header("Сравнение статистик предсказаний")
 
 statistics = pd.DataFrame({
